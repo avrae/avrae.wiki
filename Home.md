@@ -1,1 +1,2 @@
-Welcome to the avrae wiki!
+# Vision
+[TODO: Add the vision statement]

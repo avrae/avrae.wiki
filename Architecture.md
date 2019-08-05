@@ -1,0 +1,1 @@
+[TODO: Add an image that demonstrates how everything works on Avrae at a high level]

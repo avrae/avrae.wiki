@@ -4,7 +4,7 @@ Currently, Avrae is hosted in Digital Ocean.  D&D Beyond is hosted in AWS.  We w
 
 **Improve Documentation**
 
-[TODO: Explain this]
+Avrae should be easy for anyone to contribute.  This effort will allow people to get running with the different parts of the project and understand how everything works.
 
 **D&D Beyond Branding**
 

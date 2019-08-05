@@ -1,4 +1,5 @@
 - [Home](https://github.com/avrae/avrae/wiki/Home)
 - [Roadmap](https://github.com/avrae/avrae/wiki/Roadmap)
+- [Architecture](https://github.com/avrae/avrae/wiki/Architecture)
 - RCAs
   - [2019-07-29 - Avrae AWS Migration](https://github.com/avrae/avrae/wiki/Avrae-AWS-Migration)

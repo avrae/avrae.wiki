@@ -1,1 +1,1 @@
-Avrae
+© 2019 D&D Beyond | All Rights Reserved

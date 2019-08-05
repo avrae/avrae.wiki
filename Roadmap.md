@@ -1,4 +1,4 @@
-**Move to AWS**
+**[Move to AWS](https://github.com/orgs/avrae/projects/3)**
 
 Currently, Avrae is hosted in Digital Ocean.  D&D Beyond is hosted in AWS.  We will move the infrastructure to AWS because it makes sense for us, but also because we can leverage a lot more great services.
 

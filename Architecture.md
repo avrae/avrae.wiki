@@ -6,5 +6,8 @@ Avrae.io is an Angular web client that is hosted on GitHub Pages.  You can find 
 ## avrae-service
 Avrae-service is an API written in Python. Its purpose is to be the backend for Avrae.io.  You can find this code located at https://api.avrae.io.  The best way to see it in action without using the front end is to [roll a D20](https://api.avrae.io/roll?dice=1d20)!
 
-## Avrae Bot
+## avrae
 This is the bot! It is written in Python using [discord.py](https://github.com/Rapptz/discord.py). You can read the docs [here](https://avrae.readthedocs.io).
+
+## Database
+Data for Avrae is stored in a MongoDB database (In production, we host this in DocumentDB).
